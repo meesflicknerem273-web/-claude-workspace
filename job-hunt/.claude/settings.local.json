@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p ~/.ssh)",
+      "Bash(ssh-keyscan github.com)",
+      "Bash(claude plugin *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" --connect-timeout 10 https://github.com)",
+      "Bash(git config *)",
+      "Bash(timeout 1 bash -c 'echo >/dev/tcp/127.0.0.1/__TRACKED_VAR__')",
+      "Bash(tasklist)",
+      "Bash(export HTTP_PROXY=http://127.0.0.1:1088)",
+      "Bash(export HTTPS_PROXY=http://127.0.0.1:1088)",
+      "Bash(git clone *)",
+      "Bash(cp *)",
+      "Bash(npx playwright *)",
+      "mcp__playwright__browser_navigate",
+      "Bash(npm config *)",
+      "Bash(npx --yes @playwright/mcp install-browser chrome-for-testing)",
+      "Bash(rm -rf /c/Users/58407/AppData/Local/ms-playwright/mcp-chrome-for-testing-12bebea/chrome-win64)",
+      "Bash(cp -r /c/Users/58407/AppData/Local/ms-playwright/chromium-1224/chrome-win64 /c/Users/58407/AppData/Local/ms-playwright/mcp-chrome-for-testing-12bebea/chrome-win64)",
+      "Bash(rm -rf chrome-win64)",
+      "Bash(unzip -o /tmp/playwright-download-W3FSF4/playwright-download-chromium-win64-1224.zip -d /c/Users/58407/AppData/Local/ms-playwright/mcp-chrome-for-testing-12bebea/)",
+      "Read(//c/Users/58407/.cache//**)",
+      "Bash(find /tmp -maxdepth 3 -name \"*playwright*\")",
+      "Bash(npm ls *)",
+      "Bash(npm install *)",
+      "Bash(node *)",
+      "Bash(npx *)",
+      "Bash(where chrome *)"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "claude-hud-statusline": {
+      "source": "aradotso/trending-skills",
+      "sourceType": "github",
+      "skillPath": "skills/claude-hud-statusline/SKILL.md",
+      "computedHash": "cd7da022b36d2c5f94fba4dfe1815d3578b22dcce4f6ec3aa9cd1a74fba49b78"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const p = require\\('pptxgenjs'\\); console.log\\('pptxgenjs OK'\\);\")",
+      "Bash(npm install *)",
+      "Bash(node -e ' *)",
+      "Bash(winget search *)",
+      "Bash(node create-ppt.js)",
+      "Bash(npm uninstall *)",
+      "Bash(winget install *)",
+      "Bash(node gen-assets.js)",
+      "Bash(node create-ppt-pro.js)",
+      "Bash(where soffice *)",
+      "Bash(dir \"C:\\\\Program Files\\\\LibreOffice\\\\program\\\\soffice.exe\")",
+      "Bash(dir \"C:\\\\Program Files \\(x86\\)\\\\LibreOffice\\\\program\\\\soffice.exe\")",
+      "Bash(dir /s /b \"C:\\\\Program Files\\\\*soffice.exe\")",
+      "Bash(dir /s /b \"C:\\\\Program Files \\(x86\\)\\\\*soffice.exe\")",
+      "Bash(dir /s /b \"D:\\\\*soffice.exe\")",
+      "Read(//c/Program Files/**)",
+      "Bash(git config *、)",
+      "Bash(git init *)",
+      "mcp__playwright__browser_snapshot",
+      "Bash(npx @playwright/mcp install-browser chrome-for-testing)"
+    ]
+  }
+}

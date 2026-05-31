@@ -1,0 +1,6 @@
+{
+  "statusLine": {
+    "type": "command",
+    "command": "cat | jq -r '.context_window.total_input_tokens + .context_window.total_output_tokens'"
+  }
+}
